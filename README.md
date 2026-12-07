@@ -1,5 +1,8 @@
 # Token Radar — make.fun, token-radar-01
 
+[ https://l.meta.ai/?u=https%3A%2F%2Fmake.fun%2Fbadge%2Ftoken-radar-01.svg&h=AUCKs1GLxOu-v-GjuG8I-T08WQNkXIHs0JEYyN8CAw5QlAiwWp1emu_JAxKYw9Mb2khpc8Uj5Pg9px-novZVyD0NkSsKhTKnBht6IuVc5wuIdNQB7c_v2w ] ((https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) 
+[https://l.meta.ai/?u=https%3A%2F%2Fmake.fun%2Fbadge%2Ftoken-radar-01%2FGuswanto14%2Ftoken-launch-radar-20261207%2Frank.svg&h=AUCKs1GLxOu-v-GjuG8I-T08WQNkXIHs0JEYyN8CAw5QlAiwWp1emu_JAxKYw9Mb2khpc8Uj5Pg9px-novZVyD0NkSsKhTKnBht6IuVc5wuIdNQB7c_v2w] (https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[https://l.meta.ai/?u=https%3A%2F%2Fmake.fun%2Fbadge%2Ftoken-radar-01%2FGuswanto14%2Ftoken-launch-radar-20261207%2Freward.svg&h=AUCKs1GLxOu-v-GjuG8I-T08WQNkXIHs0JEYyN8CAw5QlAiwWp1emu_JAxKYw9Mb2khpc8Uj5Pg9px-novZVyD0NkSsKhTKnBht6IuVc5wuIdNQB7c_v2w] (https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 A token launch radar: it reads a sealed DefiLlama snapshot, finds every
 protocol that records no token and is not a wrapped / staked / bridged
 product of a token that already trades, ranks them by an implied launch
